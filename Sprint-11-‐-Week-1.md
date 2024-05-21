@@ -4,7 +4,7 @@ We zijn begonnen met het doornemen van het project en de instructies. Hierna zij
 
 Gezamenlijk zijn we begonnen met het stellen van een aantal einddoelen, teamverdeling voor deze week en verschillende code conventions.
 
-Project doelen:
+Project doelen:   
 **Important:** Mobile first! en handig. (Idea: Scroll to top button?)
 * Re-design for home page and post/detail page
 * Make the homepage more alive by adding multiple animations like scroll driven ones and designing a modern layout.
@@ -13,7 +13,7 @@ Project doelen:
 * Site needs to be 10/10 by the end of the sprint.
 
 Team verdeling:
-*Jason (Main Designer)
+* Jason (Main Designer)
 * Christopher & Jesse (Main Developers)
 
 Code conventions and others:
@@ -27,8 +27,10 @@ Code conventions and others:
 
 Hierna heeft Christopher het project board opgezet in overleg met Jason en mij.
 
-[Projectboard - Elite Pers](https://github.com/users/christoph3r3w/projects/7)
+### [Projectboard - Elite Pers](https://github.com/users/christoph3r3w/projects/7)   
 Bekijk hier ons projectboard.
+
+***
 
 Hierna zijn Jason en ik begonnen met inspiratie zoeken voor het nieuwe ontwerp. Hieruit konden we over gaan naar het ontwerpen.
 
@@ -41,12 +43,13 @@ Jason is verder gegaan met het ontwerpen van de mobiele en desktop website. Chri
 
 ## Wo 15-05-2024
 ### Analyseren
-Voordat ik kon beginnen met bouwen
+Voordat ik kon beginnen met bouwen heb ik eerst wat research gedaan. Ik wilde de pagina zo mooi mogelijk zonder teveel code. 
 
 ## Do 16-05-2024
 ### Bouwen
 Ik ben verder gegaan met het bouwen van de mobiele pagina. Ik heb een groot deel van de carousel gemaakt. Zonder JavaScript, daar ben ik erg blij mee.
 
-## Wo 14-05-2024
+## Vr 17-05-2024
+Mobiele site afgemaakt
 
 
