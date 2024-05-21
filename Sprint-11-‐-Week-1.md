@@ -1,6 +1,34 @@
 ## Ma 13-05-2024
 ### Analyseren
-We zijn begonnen met het doornemen van het project en de instructies. Hierna zijn we eigenlijk gelijk een planning en afspraken gaan opzetten met ons 3. Hieruit hebben we een concreet plan gemaakt van wat onze doelen zijn in dit project.
+We zijn begonnen met het doornemen van het project en de instructies. Hierna zijn we eigenlijk gelijk een planning en afspraken gaan opzetten. Hieruit hebben we een concreet plan gemaakt van wat onze doelen zijn in dit project.
+
+Gezamenlijk zijn we begonnen met het stellen van een aantal einddoelen, teamverdeling voor deze week en verschillende code conventions.
+
+Project doelen:
+**Important:** Mobile first! en handig. (Idea: Scroll to top button?)
+* Re-design for home page and post/detail page
+* Make the homepage more alive by adding multiple animations like scroll driven ones and designing a modern layout.
+* Pleasurable interactions.
+* Scroll driven animations.
+* Site needs to be 10/10 by the end of the sprint.
+
+Team verdeling:
+*Jason (Main Designer)
+* Christopher & Jesse (Main Developers)
+
+Code conventions and others:
+* Design: Sitemap, Wireframe, wireflow & breakdown
+* HTML: Semantisch, Mobile first
+* JS: camelCase
+* CSS: kebab-case, nesting, variables
+* Features maken in partials
+* Alles bouwen aan de hand van Progressive Enhancement.
+* Vraag stellen aan elkaar als je er niet uit komt.
+
+Hierna heeft Christopher het project board opgezet in overleg met Jason en mij.
+
+[Projectboard - Elite Pers](https://github.com/users/christoph3r3w/projects/7)
+Bekijk hier ons projectboard.
 
 Hierna zijn Jason en ik begonnen met inspiratie zoeken voor het nieuwe ontwerp. Hieruit konden we over gaan naar het ontwerpen.
 
