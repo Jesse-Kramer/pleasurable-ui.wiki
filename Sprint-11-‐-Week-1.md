@@ -45,6 +45,9 @@ Jason is verder gegaan met het ontwerpen van de mobiele en desktop website. Chri
 ### Analyseren
 Voordat ik kon beginnen met bouwen heb ik eerst wat research gedaan. Ik wilde de pagina zo mooi mogelijk zonder teveel code. 
 
+### Bouwen
+Begonnen met bouwen, zie commits
+
 ## Do 16-05-2024
 ### Bouwen
 Ik ben verder gegaan met het bouwen van de mobiele pagina. Ik heb een groot deel van de carousel gemaakt. Zonder JavaScript, daar ben ik erg blij mee.
