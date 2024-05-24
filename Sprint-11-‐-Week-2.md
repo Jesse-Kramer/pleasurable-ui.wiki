@@ -30,7 +30,77 @@ Vandaag heb ik mijn persoonlijke GitHub wiki bijgewerkt.
 
 ## Wo 22-05-2024
 ### Bouwen
-Vandaag moest ik laatste dingen doen aan de desktop versie. Ik wilde buttons toevoegen voor de carousels. Dit was wel even zoeken. Ik kreeg dit namelijk al snel voor elkaar, alleen lukte het mij niet om de buttons te centeren. Uiteindelijk was dit gelukt met behulp van Sanne. 
+Vandaag moest ik laatste dingen doen aan de desktop versie. Ik wilde buttons toevoegen voor de carousels. Dit was wel even zoeken. Ik kreeg de JavaScript namelijk al snel voor elkaar, alleen lukte het mij niet om de buttons te centeren. Uiteindelijk was dit gelukt met behulp van Sanne. Dit bleek achteraf niet zo lastig en best logisch. Hier heb ik weer van geleerd.
+
+```JS
+const prevButtons = document.querySelectorAll(".prevBtn");
+const nextButtons = document.querySelectorAll(".nextBtn");
+const carousels = document.querySelectorAll(".carousel ul");
+
+function updateButtonVisibility(carousel, prevButton, nextButton) {
+    const articles = carousel.querySelectorAll("li");
+    if (articles.length > 5 && window.innerWidth >= 769) {
+        prevButton.removeAttribute("hidden");
+        nextButton.removeAttribute("hidden");
+    } else {
+        prevButton.setAttribute("hidden", true);
+        nextButton.setAttribute("hidden", true);
+    }
+}
+
+function updateButtonState(carousel, prevButton, nextButton) {
+    if (carousel.scrollLeft <= 0) {
+        prevButton.classList.add('disabled');
+    } else {
+        prevButton.classList.remove('disabled');
+    }
+
+    if (carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth) {
+        nextButton.classList.add('disabled');
+    } else {
+        nextButton.classList.remove('disabled');
+    }
+}
+
+carousels.forEach((carousel, index) => {
+    const prevButton = prevButtons[index];
+    const nextButton = nextButtons[index];
+
+    updateButtonVisibility(carousel, prevButton, nextButton);
+    updateButtonState(carousel, prevButton, nextButton);
+
+    carousel.addEventListener('scroll', () => {
+        updateButtonState(carousel, prevButton, nextButton);
+    });
+
+    prevButton.addEventListener('click', function() {
+        if (carousel.scrollLeft > 0) {
+            carousel.scrollBy({
+                left: -carousel.offsetWidth,
+                behavior: 'smooth'
+            });
+        }
+    });
+
+    nextButton.addEventListener('click', function() {
+        if (carousel.scrollLeft + carousel.clientWidth < carousel.scrollWidth) {
+            carousel.scrollBy({
+                left: carousel.offsetWidth,
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+
+window.addEventListener('resize', () => { //UGLY BUT IDK HOW TO DO IT BETTER
+    carousels.forEach((carousel, index) => {
+        const prevButton = prevButtons[index];
+        const nextButton = nextButtons[index];
+        updateButtonVisibility(carousel, prevButton, nextButton);
+    });
+});
+
+```
 
 ## Do 23-05-2024
 Vandaag heb ik mijn persoonlijke documentatie bijgewerkt.
