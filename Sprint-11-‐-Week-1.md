@@ -54,5 +54,6 @@ Ik ben verder gegaan met het bouwen van de mobiele pagina. Ik heb een groot deel
 
 ## Vr 17-05-2024
 Mobiele site afgemaakt
+https://github.com/christoph3r3w/pleasurable-ui/pull/18
 
 
