@@ -36,3 +36,5 @@ Via een [pull-request](https://github.com/christoph3r3w/pleasurable-ui/pull/63) 
 ### Feedback opdrachtgever
 
 ## Vr 31-05-2024
+### Review
+Het is weer vrijdag! Dat betekent dat we weer een "Weekly Review" doen. Lees [hier](https://github.com/christoph3r3w/pleasurable-ui/wiki/Weekly-Reviews#31-mei---iteration-3) hoe de review is gegaan.
