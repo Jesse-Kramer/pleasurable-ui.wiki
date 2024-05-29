@@ -26,7 +26,8 @@ Wel heb ik het aantal posts op de highlighted sectie vergroot van 3 naar 5. Hier
 ```
 
 ## Di 21-05-2024
-Vandaag heb ik mijn persoonlijke GitHub wiki bijgewerkt.
+### Analyseren
+Vandaag heb ik bekeken wat ik heb gedaan en hoe ik dit kan beschrijven in mijn Wiki.
 
 ## Wo 22-05-2024
 https://github.com/christoph3r3w/pleasurable-ui/pull/29
@@ -104,7 +105,11 @@ window.addEventListener('resize', () => { //UGLY BUT IDK HOW TO DO IT BETTER
 ```
 
 ## Do 23-05-2024
-Vandaag heb ik mijn persoonlijke documentatie bijgewerkt.
+### Analyseren
+Vandaag heb ik bekeken wat ik heb gedaan en hoe ik dit kan beschrijven in mijn Wiki.
 
 ## Vr 24-05-2024
 https://github.com/christoph3r3w/pleasurable-ui/pull/48
+
+### Analyseren
+Het is weer vrijdag! Dat betekent dat we weer een "Weekly Review" doen. Lees [hier](https://github.com/Jesse-Kramer/pleasurable-ui/wiki/Reflection-and-Review) hoe de review is gegaan.
