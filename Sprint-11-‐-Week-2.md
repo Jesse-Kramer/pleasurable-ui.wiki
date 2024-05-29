@@ -29,6 +29,7 @@ Wel heb ik het aantal posts op de highlighted sectie vergroot van 3 naar 5. Hier
 Vandaag heb ik mijn persoonlijke GitHub wiki bijgewerkt.
 
 ## Wo 22-05-2024
+https://github.com/christoph3r3w/pleasurable-ui/pull/29
 ### Bouwen
 Vandaag moest ik laatste dingen doen aan de desktop versie. Ik wilde buttons toevoegen voor de carousels. Dit was wel even zoeken. Ik kreeg de JavaScript namelijk al snel voor elkaar, alleen lukte het mij niet om de buttons te centeren. Uiteindelijk was dit gelukt met behulp van Sanne. Dit bleek achteraf niet zo lastig en best logisch. Hier heb ik weer van geleerd.
 
@@ -106,3 +107,4 @@ window.addEventListener('resize', () => { //UGLY BUT IDK HOW TO DO IT BETTER
 Vandaag heb ik mijn persoonlijke documentatie bijgewerkt.
 
 ## Vr 24-05-2024
+https://github.com/christoph3r3w/pleasurable-ui/pull/48
