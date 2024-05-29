@@ -168,5 +168,5 @@ Dit was makkelijk te testen, als de data en meta niet werden geparsed dan werkte
 ### Integreren
 Via een [pull-request](https://github.com/christoph3r3w/pleasurable-ui/pull/48) heb ik mijn interactie naar de main branch gepushed.
 
-### Analyseren
+### Review
 Het is weer vrijdag! Dat betekent dat we weer een "Weekly Review" doen. Lees [hier](https://github.com/Jesse-Kramer/pleasurable-ui/wiki/Reflection-and-Review) hoe de review is gegaan.
