@@ -56,4 +56,7 @@ Ik ben verder gegaan met het bouwen van de mobiele pagina. Ik heb een groot deel
 Mobiele site afgemaakt
 https://github.com/christoph3r3w/pleasurable-ui/pull/18
 
+### Analyseren
+Het is weer vrijdag! Dat betekent dat we weer een "Weekly Review" doen. Lees [hier](https://github.com/christoph3r3w/pleasurable-ui/wiki/Weekly-Reviews#17-mei---iteration-1) hoe de review is gegaan.
+
 
